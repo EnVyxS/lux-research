@@ -2,11 +2,11 @@
 
 | Interval | Simbol | Hari | Baris | Diharapkan | Terisi | Celah/simbol |
 |---|---|---|---|---|---|---|
-| 1h | 765 | 16,798 | 403,133 | 403,152 | 1.0 | 0.0 |
-| 4h | 765 | 16,798 | 100,784 | 100,788 | 1.0 | 0.0 |
+| 1h | 765 | 22,125 | 530,981 | 531,000 | 1.0 | 0.0 |
+| 4h | 765 | 22,125 | 132,746 | 132,750 | 1.0 | 0.0 |
 
 ## Perbandingan interval
 
-- Hari ditambal 1h: 16,798, 4h: 16,798
+- Hari ditambal 1h: 22,125, 4h: 22,125
 - Rasio baris 1h:4h = 4.0 (seharusnya 4,0)
 - Diagnosis: **jumlah hari sama, selisih ada pada isi berkas**
