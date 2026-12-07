@@ -2,104 +2,86 @@
   "1h": {
     "simbol_aktif": 765,
     "bar_per_hari_diharapkan": 24,
-    "total_hari_ditambal": 22125,
-    "total_baris": 530981,
-    "baris_diharapkan": 531000,
+    "total_hari_ditambal": 4649,
+    "total_baris": 111576,
+    "baris_diharapkan": 111576,
     "rasio_terisi": 1.0,
-    "simbol_tepat": 763,
-    "simbol_kurang": 2,
+    "simbol_tepat": 765,
+    "simbol_kurang": 0,
     "simbol_lebih": 0,
     "total_celah": 3,
     "celah_per_simbol": 0.0,
-    "celah_per_hari": 0.0001,
+    "celah_per_hari": 0.0006,
     "sebaran_hari_perlu": {
       "1": 1,
-      "13": 1,
-      "18": 1,
+      "6": 758,
+      "7": 3,
       "23": 1,
       "27": 1,
-      "29": 757,
-      "30": 3
+      "29": 1
     },
-    "contoh_kurang": [
-      {
-        "symbol": "ANTUSDT",
-        "hari_perlu": 13,
-        "baris": 302,
-        "target": 312,
-        "kekurangan": 10,
-        "celah_kisi": 0
-      },
-      {
-        "symbol": "NUUSDT",
-        "hari_perlu": 18,
-        "baris": 423,
-        "target": 432,
-        "kekurangan": 9,
-        "celah_kisi": 0
-      }
-    ],
+    "contoh_kurang": [],
     "contoh_lebih": [],
     "celah_terbanyak": [
       {
         "symbol": "BCHUSDT",
-        "hari_perlu": 30,
+        "hari_perlu": 7,
         "celah_kisi": 1,
-        "baris": 720
+        "baris": 168
       },
       {
         "symbol": "BTCUSDT",
-        "hari_perlu": 30,
+        "hari_perlu": 7,
         "celah_kisi": 1,
-        "baris": 720
+        "baris": 168
       },
       {
         "symbol": "ETHUSDT",
-        "hari_perlu": 30,
+        "hari_perlu": 7,
         "celah_kisi": 1,
-        "baris": 720
+        "baris": 168
       },
       {
         "symbol": "0GUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "1000LUNCUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "1000SHIBUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "1INCHUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "4USDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "AAVEUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "ACUUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "AERGOUSDT",
@@ -109,191 +91,173 @@
       },
       {
         "symbol": "AGLDUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "AIGENSYNUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "AIUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "AKTUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "ALICEUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "ALPHAUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "AMBUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "ANIMEUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "APEUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "ARBUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "ARKUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "ARXUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "ASTRUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       },
       {
         "symbol": "ATOMUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 696
+        "baris": 144
       }
     ]
   },
   "4h": {
     "simbol_aktif": 765,
     "bar_per_hari_diharapkan": 6,
-    "total_hari_ditambal": 22125,
-    "total_baris": 132746,
-    "baris_diharapkan": 132750,
+    "total_hari_ditambal": 4649,
+    "total_baris": 27894,
+    "baris_diharapkan": 27894,
     "rasio_terisi": 1.0,
-    "simbol_tepat": 763,
-    "simbol_kurang": 2,
+    "simbol_tepat": 765,
+    "simbol_kurang": 0,
     "simbol_lebih": 0,
     "total_celah": 3,
     "celah_per_simbol": 0.0,
-    "celah_per_hari": 0.0001,
+    "celah_per_hari": 0.0006,
     "sebaran_hari_perlu": {
       "1": 1,
-      "13": 1,
-      "18": 1,
+      "6": 758,
+      "7": 3,
       "23": 1,
       "27": 1,
-      "29": 757,
-      "30": 3
+      "29": 1
     },
-    "contoh_kurang": [
-      {
-        "symbol": "NUUSDT",
-        "hari_perlu": 18,
-        "baris": 106,
-        "target": 108,
-        "kekurangan": 2,
-        "celah_kisi": 0
-      },
-      {
-        "symbol": "ANTUSDT",
-        "hari_perlu": 13,
-        "baris": 76,
-        "target": 78,
-        "kekurangan": 2,
-        "celah_kisi": 0
-      }
-    ],
+    "contoh_kurang": [],
     "contoh_lebih": [],
     "celah_terbanyak": [
       {
         "symbol": "BCHUSDT",
-        "hari_perlu": 30,
+        "hari_perlu": 7,
         "celah_kisi": 1,
-        "baris": 180
+        "baris": 42
       },
       {
         "symbol": "BTCUSDT",
-        "hari_perlu": 30,
+        "hari_perlu": 7,
         "celah_kisi": 1,
-        "baris": 180
+        "baris": 42
       },
       {
         "symbol": "ETHUSDT",
-        "hari_perlu": 30,
+        "hari_perlu": 7,
         "celah_kisi": 1,
-        "baris": 180
+        "baris": 42
       },
       {
         "symbol": "0GUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "1000LUNCUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "1000SHIBUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "1INCHUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "4USDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "AAVEUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "ACUUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "AERGOUSDT",
@@ -303,94 +267,94 @@
       },
       {
         "symbol": "AGLDUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "AIGENSYNUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "AIUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "AKTUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "ALICEUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "ALPHAUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "AMBUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "ANIMEUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "APEUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "ARBUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "ARKUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "ARXUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "ASTRUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       },
       {
         "symbol": "ATOMUSDT",
-        "hari_perlu": 29,
+        "hari_perlu": 6,
         "celah_kisi": 0,
-        "baris": 174
+        "baris": 36
       }
     ]
   },
   "perbandingan": {
     "hari_sama": true,
-    "hari_1h": 22125,
-    "hari_4h": 22125,
+    "hari_1h": 4649,
+    "hari_4h": 4649,
     "rasio_baris_1h_per_4h": 4.0,
     "rasio_seharusnya": 4.0,
     "diagnosis": "jumlah hari sama, selisih ada pada isi berkas"
