@@ -1,28 +1,28 @@
 {
-  "waktu_utc": "2026-12-07T11:06:04+00:00",
+  "waktu_utc": "2026-12-14T17:03:40+00:00",
   "jumlah_shard": 4,
   "total": {
     "1h": {
-      "baris": 111576,
+      "baris": 239424,
       "simbol_berhasil": 790,
       "simbol_gagal": 0,
       "simbol_butuh_backfill": 765,
-      "total_hari_diunduh": 4649,
+      "total_hari_diunduh": 9976,
       "total_duplikat": 0,
       "total_celah_kisi": 3,
-      "bytes": 5292732,
-      "detik_maks": 206.3
+      "bytes": 10816037,
+      "detik_maks": 296.5
     },
     "4h": {
-      "baris": 27894,
+      "baris": 59856,
       "simbol_berhasil": 790,
       "simbol_gagal": 0,
       "simbol_butuh_backfill": 765,
-      "total_hari_diunduh": 4649,
+      "total_hari_diunduh": 9976,
       "total_duplikat": 0,
       "total_celah_kisi": 3,
-      "bytes": 1520095,
-      "detik_maks": 207.0
+      "bytes": 3114131,
+      "detik_maks": 370.5
     }
   },
   "gerbang": {
@@ -46,136 +46,136 @@
       "shards": 4,
       "quote": "USDT",
       "simbol_ditugaskan": 198,
-      "mulai_utc": "2026-12-07T10:58:57+00:00",
+      "mulai_utc": "2026-12-14T16:52:13+00:00",
       "interval": {
         "1h": {
-          "baris": 27792,
+          "baris": 59544,
           "simbol_berhasil": 198,
           "simbol_gagal": 0,
           "simbol_butuh_backfill": 191,
-          "total_hari_diunduh": 1158,
+          "total_hari_diunduh": 2481,
           "total_duplikat": 0,
           "total_celah_kisi": 0,
           "berkas": "out/ohlcv_1h_tail_shard00.parquet",
-          "bytes": 1340688,
-          "detik": 206.3
+          "bytes": 2706039,
+          "detik": 281.7
         },
         "4h": {
-          "baris": 6948,
+          "baris": 14886,
           "simbol_berhasil": 198,
           "simbol_gagal": 0,
           "simbol_butuh_backfill": 191,
-          "total_hari_diunduh": 1158,
+          "total_hari_diunduh": 2481,
           "total_duplikat": 0,
           "total_celah_kisi": 0,
           "berkas": "out/ohlcv_4h_tail_shard00.parquet",
-          "bytes": 388506,
-          "detik": 207.0
+          "bytes": 783866,
+          "detik": 278.1
         }
       },
-      "selesai_utc": "2026-12-07T11:05:50+00:00"
+      "selesai_utc": "2026-12-14T17:01:32+00:00"
     },
     {
       "shard": 1,
       "shards": 4,
       "quote": "USDT",
       "simbol_ditugaskan": 198,
-      "mulai_utc": "2026-12-07T10:59:04+00:00",
+      "mulai_utc": "2026-12-14T16:52:17+00:00",
       "interval": {
         "1h": {
-          "baris": 28944,
+          "baris": 61872,
           "simbol_berhasil": 198,
           "simbol_gagal": 0,
           "simbol_butuh_backfill": 197,
-          "total_hari_diunduh": 1206,
+          "total_hari_diunduh": 2578,
           "total_duplikat": 0,
           "total_celah_kisi": 1,
           "berkas": "out/ohlcv_1h_tail_shard01.parquet",
-          "bytes": 1358085,
-          "detik": 196.1
+          "bytes": 2802629,
+          "detik": 278.0
         },
         "4h": {
-          "baris": 7236,
+          "baris": 15468,
           "simbol_berhasil": 198,
           "simbol_gagal": 0,
           "simbol_butuh_backfill": 197,
-          "total_hari_diunduh": 1206,
+          "total_hari_diunduh": 2578,
           "total_duplikat": 0,
           "total_celah_kisi": 1,
           "berkas": "out/ohlcv_4h_tail_shard01.parquet",
-          "bytes": 391706,
-          "detik": 196.5
+          "bytes": 807833,
+          "detik": 271.7
         }
       },
-      "selesai_utc": "2026-12-07T11:05:36+00:00"
+      "selesai_utc": "2026-12-14T17:01:27+00:00"
     },
     {
       "shard": 2,
       "shards": 4,
       "quote": "USDT",
       "simbol_ditugaskan": 197,
-      "mulai_utc": "2026-12-07T10:59:12+00:00",
+      "mulai_utc": "2026-12-14T16:52:17+00:00",
       "interval": {
         "1h": {
-          "baris": 28032,
+          "baris": 59952,
           "simbol_berhasil": 197,
           "simbol_gagal": 0,
           "simbol_butuh_backfill": 191,
-          "total_hari_diunduh": 1168,
+          "total_hari_diunduh": 2498,
           "total_duplikat": 0,
           "total_celah_kisi": 1,
           "berkas": "out/ohlcv_1h_tail_shard02.parquet",
-          "bytes": 1326569,
-          "detik": 129.7
+          "bytes": 2720772,
+          "detik": 292.0
         },
         "4h": {
-          "baris": 7008,
+          "baris": 14988,
           "simbol_berhasil": 197,
           "simbol_gagal": 0,
           "simbol_butuh_backfill": 191,
-          "total_hari_diunduh": 1168,
+          "total_hari_diunduh": 2498,
           "total_duplikat": 0,
           "total_celah_kisi": 1,
           "berkas": "out/ohlcv_4h_tail_shard02.parquet",
-          "bytes": 377858,
-          "detik": 131.4
+          "bytes": 776457,
+          "detik": 286.3
         }
       },
-      "selesai_utc": "2026-12-07T11:03:34+00:00"
+      "selesai_utc": "2026-12-14T17:01:55+00:00"
     },
     {
       "shard": 3,
       "shards": 4,
       "quote": "USDT",
       "simbol_ditugaskan": 197,
-      "mulai_utc": "2026-12-07T10:59:02+00:00",
+      "mulai_utc": "2026-12-14T16:52:18+00:00",
       "interval": {
         "1h": {
-          "baris": 26808,
+          "baris": 58056,
           "simbol_berhasil": 197,
           "simbol_gagal": 0,
           "simbol_butuh_backfill": 186,
-          "total_hari_diunduh": 1117,
+          "total_hari_diunduh": 2419,
           "total_duplikat": 0,
           "total_celah_kisi": 1,
           "berkas": "out/ohlcv_1h_tail_shard03.parquet",
-          "bytes": 1267390,
-          "detik": 155.3
+          "bytes": 2586597,
+          "detik": 296.5
         },
         "4h": {
-          "baris": 6702,
+          "baris": 14514,
           "simbol_berhasil": 197,
           "simbol_gagal": 0,
           "simbol_butuh_backfill": 186,
-          "total_hari_diunduh": 1117,
+          "total_hari_diunduh": 2419,
           "total_duplikat": 0,
           "total_celah_kisi": 1,
           "berkas": "out/ohlcv_4h_tail_shard03.parquet",
-          "bytes": 362025,
-          "detik": 151.5
+          "bytes": 745975,
+          "detik": 370.5
         }
       },
-      "selesai_utc": "2026-12-07T11:04:09+00:00"
+      "selesai_utc": "2026-12-14T17:03:25+00:00"
     }
   ]
 }
